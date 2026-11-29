@@ -1,1 +1,20 @@
-{"skipped_locally": true, "reason": "moved to peer 2026-11-27 12:55"}
+{
+ "source": "peer imtiaj-pc-bubbly-stream",
+ "best": {
+  "ep": 19,
+  "val_top1": 0.4577,
+  "top1": 0.86,
+  "top5": 0.99,
+  "single_top1": 0.1654,
+  "n_curve_partial": {
+   "1": 0.164,
+   "80": 0.86
+  }
+ },
+ "args": {
+  "sub": 5,
+  "tag": "atm_l811",
+  "seeds": "2",
+  "eeg": "atm"
+ }
+}

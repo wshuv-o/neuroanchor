@@ -1,1 +1,19 @@
-{"skipped_locally": true, "reason": "run on peer"}
+{
+ "source": "peer imtiaj-pc-bubbly-stream",
+ "best": {
+  "ep": 21,
+  "val_top1": 0.752,
+  "top1": 0.985,
+  "top5": 1.0,
+  "single_top1": 0.3205,
+  "n_curve_partial": {
+   "1": 0.313,
+   "80": 0.985
+  }
+ },
+ "args": {
+  "sub": 8,
+  "tag": "abl_l811",
+  "seeds": "1"
+ }
+}
