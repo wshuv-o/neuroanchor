@@ -1,4 +1,6 @@
-data/
+data/eeg/
+data/images/
+data/sd21unclip/
 outputs/
 tmp_download/
 *.npz
