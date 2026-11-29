@@ -1,0 +1,20 @@
+{
+ "source": "peer imtiaj-pc-bubbly-stream",
+ "best": {
+  "ep": 20,
+  "val_top1": 0.3488,
+  "top1": 0.76,
+  "top5": 0.96,
+  "single_top1": 0.1298,
+  "n_curve_partial": {
+   "1": 0.117,
+   "80": 0.76
+  }
+ },
+ "args": {
+  "sub": 4,
+  "tag": "nice_l811",
+  "seeds": "0",
+  "eeg": "nice"
+ }
+}

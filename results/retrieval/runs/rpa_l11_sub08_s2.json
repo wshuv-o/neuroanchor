@@ -1,0 +1,19 @@
+{
+ "source": "peer imtiaj-pc-bubbly-stream F:/things/runs/rpa (full JSON incl. n_curve there)",
+ "best": {
+  "ep": 20,
+  "val_top1": 0.7056,
+  "top1": 0.99,
+  "top5": 1.0,
+  "single_top1": 0.3149,
+  "n_curve_partial": {
+   "1": 0.3075,
+   "80": 0.99
+  }
+ },
+ "args": {
+  "sub": 8,
+  "tag": "rpa_w0",
+  "seeds": "2"
+ }
+}

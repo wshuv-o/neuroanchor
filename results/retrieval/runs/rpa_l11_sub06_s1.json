@@ -1,0 +1,1 @@
+{"source": "peer machine imtiaj-pc (RTX 3060 Ti), numbers as reported in its message", "best": {"ep": 11, "val_top1": 0.597, "top1": 0.97, "top5": 1.0, "single_top1": 0.2119}, "args": {"sub": 6, "tag": "rpa_w0", "seeds": "1"}}

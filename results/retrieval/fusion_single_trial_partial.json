@@ -1,0 +1,62 @@
+{
+ "1_0": {
+  "sub": 1,
+  "seed": 0,
+  "proj": 20.60625,
+  "atm": 21.10625,
+  "fused": 25.26875
+ },
+ "2_0": {
+  "sub": 2,
+  "seed": 0,
+  "proj": 18.85625,
+  "atm": 17.724999999999998,
+  "fused": 22.525000000000002
+ },
+ "2_1": {
+  "sub": 2,
+  "seed": 1,
+  "proj": 19.35625,
+  "atm": 18.45625,
+  "fused": 23.0625
+ },
+ "2_2": {
+  "sub": 2,
+  "seed": 2,
+  "proj": 19.43125,
+  "atm": 19.06875,
+  "fused": 23.35625
+ },
+ "3_0": {
+  "sub": 3,
+  "seed": 0,
+  "proj": 22.28125,
+  "atm": 22.75,
+  "fused": 27.150000000000002
+ },
+ "ctrl_atm_l811_1": {
+  "sub": 1,
+  "model": "atm_l811",
+  "two_seed_ensemble": 23.21875
+ },
+ "ctrl_abl_l811_2": {
+  "sub": 2,
+  "model": "abl_l811",
+  "two_seed_ensemble": 20.2375
+ },
+ "ctrl_atm_l811_2": {
+  "sub": 2,
+  "model": "atm_l811",
+  "two_seed_ensemble": 19.493750000000002
+ },
+ "ctrl_atm_l811_3": {
+  "sub": 3,
+  "model": "atm_l811",
+  "two_seed_ensemble": 24.20625
+ },
+ "ctrl_atm_l811_5": {
+  "sub": 5,
+  "model": "atm_l811",
+  "two_seed_ensemble": 17.625
+ }
+}

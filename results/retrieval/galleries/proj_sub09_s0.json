@@ -1,0 +1,23 @@
+{
+ "best": {
+  "ep": 19,
+  "val_top1": 0.4677,
+  "val_top5": 0.7359,
+  "val200_top1": 0.555,
+  "top1": 0.96,
+  "top5": 1.0,
+  "single_top1": 0.1391
+ },
+ "args": {
+  "sub": 9,
+  "layers": "8,11",
+  "seeds": "0",
+  "epochs": 25,
+  "lr": 0.0005,
+  "bs": 512,
+  "drop": 0.5,
+  "eeg": "ubp",
+  "tag": "knn_l811"
+ },
+ "_note": "collected from the machine that ran it; floats may be rounded to 4 decimals and per-epoch history omitted"
+}

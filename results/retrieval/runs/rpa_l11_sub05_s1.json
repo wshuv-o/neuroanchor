@@ -1,0 +1,15 @@
+{
+ "source": "peer imtiaj-pc-bubbly-stream F:/things/runs/rpa",
+ "best": {
+  "ep": 18,
+  "val_top1": 0.427,
+  "top1": 0.955,
+  "top5": 0.995,
+  "single_top1": 0.1484
+ },
+ "args": {
+  "sub": 5,
+  "tag": "rpa_w0",
+  "seeds": "1"
+ }
+}

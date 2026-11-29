@@ -1,0 +1,17 @@
+{
+ "sub": 4,
+ "k": 16,
+ "T": 0.2,
+ "val": {
+  "k": 16,
+  "T": 0.2,
+  "val_two_way": 0.72,
+  "val_cos": 0.6193
+ },
+ "test_two_way_avg": 0.7825,
+ "test_two_way_single": 0.6346,
+ "test_cos_avg": 0.6531,
+ "test_cos_single": 0.5989,
+ "floor_cos": 0.6202,
+ "_note": "collected from the machine that ran it; floats may be rounded to 4 decimals and per-epoch history omitted"
+}

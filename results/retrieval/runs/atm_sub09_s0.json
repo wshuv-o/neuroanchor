@@ -1,0 +1,20 @@
+{
+ "source": "peer imtiaj-pc-bubbly-stream",
+ "best": {
+  "ep": 13,
+  "val_top1": 0.4294,
+  "top1": 0.9,
+  "top5": 0.995,
+  "single_top1": 0.1417,
+  "n_curve_partial": {
+   "1": 0.144,
+   "80": 0.9
+  }
+ },
+ "args": {
+  "sub": 9,
+  "tag": "atm_l811",
+  "seeds": "0",
+  "eeg": "atm"
+ }
+}

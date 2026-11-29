@@ -1,0 +1,1 @@
+{"n":200,"PixCorr":0.1625,"SSIM":0.4577,"AlexNet(2)":0.6888,"AlexNet(5)":0.7341,"Inception":0.5996,"CLIP":0.6389,"EffNet-B":0.9166,"SwAV":0.5971,"source":"peer 3060Ti"}

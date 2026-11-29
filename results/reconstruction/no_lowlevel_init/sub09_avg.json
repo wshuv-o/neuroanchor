@@ -1,0 +1,12 @@
+{
+ "n": 200,
+ "PixCorr": 0.0873,
+ "SSIM": 0.3107,
+ "AlexNet(2)": 0.7293,
+ "AlexNet(5)": 0.8358,
+ "Inception": 0.7451,
+ "CLIP": 0.7644,
+ "EffNet-B": 0.849,
+ "SwAV": 0.5369,
+ "_note": "collected from the machine that ran it; floats may be rounded to 4 decimals and per-epoch history omitted"
+}

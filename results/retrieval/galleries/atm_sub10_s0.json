@@ -1,0 +1,23 @@
+{
+ "best": {
+  "ep": 18,
+  "val_top1": 0.6915,
+  "val_top5": 0.9012,
+  "val200_top1": 0.785,
+  "top1": 0.96,
+  "top5": 0.995,
+  "single_top1": 0.2689
+ },
+ "args": {
+  "sub": 10,
+  "layers": "8,11",
+  "seeds": "0",
+  "epochs": 25,
+  "lr": 0.0005,
+  "bs": 512,
+  "drop": 0.5,
+  "eeg": "atm",
+  "tag": "knn_atm"
+ },
+ "_note": "collected from the machine that ran it; floats may be rounded to 4 decimals and per-epoch history omitted"
+}
