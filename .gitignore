@@ -1,0 +1,10 @@
+data/
+outputs/
+tmp_download/
+*.npz
+*.npy
+*.pt
+*.pth
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

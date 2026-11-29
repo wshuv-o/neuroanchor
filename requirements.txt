@@ -1,0 +1,15 @@
+numpy>=1.26
+scipy>=1.13
+torch>=2.4
+torchvision>=0.19
+open_clip_torch>=2.24
+huggingface_hub>=0.23
+diffusers>=0.30
+transformers>=4.44
+accelerate>=0.33
+safetensors>=0.4
+scikit-image>=0.22
+pillow>=10.0
+pyyaml>=6.0
+matplotlib>=3.9
+mne>=1.8
