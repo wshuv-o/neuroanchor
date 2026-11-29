@@ -87,9 +87,14 @@ Reconstruction, all 200 test images (two-way identification in %; EffNet-B and S
 |---|---|---|---|---|---|---|---|---|
 | ATM, subject 8, published | 0.160 | 0.345 | 77.6 | 86.6 | 73.4 | 78.6 | - | 0.582 |
 | NeuroAnchor w/o low-level init., subject 8 | 0.096 | 0.307 | 74.6 | 85.6 | 76.8 | 75.9 | 0.851 | 0.550 |
+| NeuroAnchor, shuffled blend (control), subject 8 | 0.106 | 0.427 | 70.6 | 81.6 | 74.6 | 76.2 | 0.858 | 0.542 |
 | NeuroAnchor, subject 8 | 0.254 | 0.450 | 83.0 | 87.4 | 77.2 | 77.3 | 0.848 | 0.535 |
 | NeuroAnchor, mean of 10 subjects | 0.230 | 0.450 | 81.9 | 86.2 | 74.3 | 77.5 | 0.854 | 0.530 |
 | NeuroAnchor, single trial, mean of 10 | 0.148 | 0.454 | 68.3 | 71.0 | 59.6 | 62.9 | 0.933 | 0.611 |
+
+The shuffled-blend control keeps each image's anchor but starts denoising from the blend retrieved for another
+test image: PixCorr and AlexNet(2) fall to the level without initialisation, while SSIM stays high, so the PixCorr
+gain depends on the EEG retrieval and most of the SSIM gain comes from the blurred initialisation itself.
 
 Per-subject numbers are in `results/reconstruction/final/`. Reconstructions of different subjects were generated on
 different GPUs with the same code, weights and seeds; diffusion sampling is not bitwise reproducible across GPUs.
