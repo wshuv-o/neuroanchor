@@ -57,6 +57,22 @@ def half_score(X, reps, k, splits, rng):
     return 100 * float(np.mean(acc))
 
 
+# Table 3: Q in fixed windows (samples at 250 Hz from image onset)
+WINDOWS = {"0-100": (0, 25), "0-200": (0, 50), "0-300": (0, 75), "0-500": (0, 125), "0-700": (0, 175),
+           "200-400": (50, 100), "400-600": (100, 150), "200-700": (50, 175)}
+
+
+def window_scores(X, splits, rng):
+    """Q in each window with the probe draws of template_score for n=1, so the 0-700 ms value equals Q."""
+    acc = {w: [] for w in WINDOWS}
+    for _ in range(splits):
+        perm = rng.permutation(X.shape[1])
+        P, T = X[:, perm[0]], X[:, perm[1:]].mean(1)
+        for w, (a, b) in WINDOWS.items():
+            acc[w].append(identify(P[..., a:b].reshape(len(P), -1), T[..., a:b].reshape(len(T), -1)))
+    return {w: 100 * float(np.mean(v)) for w, v in acc.items()}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default="config/train.yaml")
@@ -69,9 +85,10 @@ def main():
     a = ap.parse_args()
     P = data_paths(load_config(a.config))
     os.makedirs(a.out, exist_ok=True)
-    rel = []
+    rel, windows = [], {}
     for s in [int(x) for x in a.subs.split(",")]:
         X = load_single17(str(P["eeg"]), s)
+        windows[str(s)] = window_scores(X, a.splits, np.random.RandomState(s))
         f = f"{a.out}/sub{s:02d}.json"
         if not os.path.exists(f):
             r = template_score(X, [int(x) for x in a.ns.split(",")], a.splits, a.win, a.step, np.random.RandomState(s))
@@ -85,6 +102,7 @@ def main():
                         **{f"k{k}": half_score(X, h1, k, 40, rng) for k in (4, 9, 19)}))
         log(f"sub-{s:02d}: Q {100 * q:.1f}% ({fano_bits(q):.2f} bits), halves {rel[-1]['half1']:.1f} / {rel[-1]['half2']:.1f}")
     json.dump(rel, open(f"{a.out}/reliability.json", "w"), indent=1)
+    json.dump(windows, open(f"{a.out}/windows.json", "w"), indent=1)
     from scipy import stats
     h1 = np.array([r["half1"] for r in rel])
     h2 = np.array([r["half2"] for r in rel])
